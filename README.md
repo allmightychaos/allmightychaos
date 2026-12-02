@@ -108,15 +108,15 @@ PROGRAMMING LANGUAGES AND TOOLS SECTION
 <!--START_SECTION:waka-->
 
 ```txt
-From: 23 October 2022 - To: 29 November 2026
+From: 23 October 2022 - To: 30 November 2026
 
-Total Time: 1,544 hrs 56 mins
+Total Time: 1,547 hrs 46 mins
 
-Other                      681 hrs 47 mins       ███████████░░░░░░░░░░░░░░   44.13 %
-Markdown                   153 hrs 42 mins       ██▒░░░░░░░░░░░░░░░░░░░░░░   09.95 %
-TypeScript                 140 hrs 5 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   09.07 %
-JavaScript                 102 hrs 5 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.61 %
-HTML                       72 hrs 13 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   04.67 %
+Other                      681 hrs 48 mins       ███████████░░░░░░░░░░░░░░   44.05 %
+Markdown                   155 hrs 9 mins        ██▓░░░░░░░░░░░░░░░░░░░░░░   10.02 %
+TypeScript                 140 hrs 42 mins       ██▒░░░░░░░░░░░░░░░░░░░░░░   09.09 %
+JavaScript                 102 hrs 6 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.60 %
+HTML                       72 hrs 15 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   04.67 %
 ```
 
 <!--END_SECTION:waka-->

@@ -38,7 +38,7 @@ ABOUT ME SECTION
 
 - <img src="https://em-content.zobj.net/thumbs/240/apple/325/desktop-computer_1f5a5-fe0f.png" height="20em"/> Software Developer
 - <img src="https://em-content.zobj.net/thumbs/240/apple/325/man-technologist_1f468-200d-1f4bb.png" height="20em"/> Network Manager
-- <img src="https://em-content.zobj.net/thumbs/240/apple/325/graduation-cap_1f393.png" height="20em"/> Studying computer science and software development (major)
+- <img src="https://em-content.zobj.net/thumbs/240/apple/325/graduation-cap_1f393.png" height="20em"/> Finished studying computer science and software development (major)
 - <img src="https://em-content.zobj.net/thumbs/240/whatsapp/326/globe-with-meridians_1f310.png" height="20em"/> You can access all my open-source projects **here** on GitHub
 
 Hey there! I first got into coding when I was around ten years old (started with Minecraft Mods), and honestly, I never looked back since then. It's been an awesome journey that's made me the coder I am today: someone who's passionate about constantly pushing his limits, growing and exploring new technologies.  
@@ -78,16 +78,16 @@ PROGRAMMING LANGUAGES AND TOOLS SECTION
 
 <h3 align="center">Operating Systems</h3>
 <p align="center">
-  <a href="https://www.apple.com/os/macos/" target="_blank"><code><img height="50" src="https://github.com/allmightychaos/.github/blob/main/.resources/tools/tahoe.svg"></code></a>
+  <a href="https://www.apple.com/os/macos/" target="_blank"><code><img height="50" src="https://github.com/allmightychaos/.github/blob/main/.resources/tools/goldengate.svg"></code></a>
   <a href="https://www.microsoft.com/windows/windows-11" target="_blank"><code><img height="50" src="https://github.com/allmightychaos/.github/blob/main/.resources/tools/win11.svg"></code></a>
 </p>
 
 <h3 align="center">Tools</h3>
 <p align="center">
   <a href="https://code.visualstudio.com" target="_blank"><code><img height="50" src="https://github.com/allmightychaos/.github/blob/main/.resources/tools/vscode.svg"></code></a>
-  <a href="https://geminicli.com/" target="_blank"><code><img height="50" src="https://github.com/allmightychaos/.github/blob/main/.resources/tools/gemini-cli.svg"></code></a>
-  <a href="https://gemini.google.com/app" target="_blank"><code><img height="50" src="https://github.com/allmightychaos/.github/blob/main/.resources/tools/gemini.svg"></code></a>
-  <a href="https://aistudio.google.com" target="_blank"><code><img height="50" src="https://github.com/allmightychaos/.github/blob/main/.resources/tools/aistudio.svg"></code></a>
+  <a href="https://code.claude.com" target="_blank"><code><img height="50" src="https://github.com/allmightychaos/.github/blob/main/.resources/tools/claude-code.svg"></code></a>
+  <a href="https://claude.com/download" target="_blank"><code><img height="50" src="https://github.com/allmightychaos/.github/blob/main/.resources/tools/claude-desktop.svg"></code></a>
+  <a href="https://ghostty.org" target="_blank"><code><img height="50" src="https://github.com/allmightychaos/.github/blob/main/.resources/tools/ghostty.svg"></code></a>
 </p>
 
 

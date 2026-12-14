@@ -78,15 +78,14 @@ PROGRAMMING LANGUAGES AND TOOLS SECTION
 
 <h3 align="center">Operating Systems</h3>
 <p align="center">
-  <a href="https://www.apple.com/os/macos/" target="_blank"><code><img height="50" src="https://github.com/allmightychaos/.github/blob/main/.resources/tools/goldengate.svg"></code></a>
+  <a href="https://www.apple.com/os/macos/" target="_blank"><code><img height="50" src="https://github.com/allmightychaos/.github/blob/main/.resources/tools/goldengate.png"></code></a>
   <a href="https://www.microsoft.com/windows/windows-11" target="_blank"><code><img height="50" src="https://github.com/allmightychaos/.github/blob/main/.resources/tools/win11.svg"></code></a>
 </p>
 
 <h3 align="center">Tools</h3>
 <p align="center">
   <a href="https://code.visualstudio.com" target="_blank"><code><img height="50" src="https://github.com/allmightychaos/.github/blob/main/.resources/tools/vscode.svg"></code></a>
-  <a href="https://code.claude.com" target="_blank"><code><img height="50" src="https://github.com/allmightychaos/.github/blob/main/.resources/tools/claude-code.svg"></code></a>
-  <a href="https://claude.com/download" target="_blank"><code><img height="50" src="https://github.com/allmightychaos/.github/blob/main/.resources/tools/claude-desktop.svg"></code></a>
+  <a href="https://claude.com" target="_blank"><code><img height="50" src="https://github.com/allmightychaos/.github/blob/main/.resources/tools/claude.svg"></code></a>
   <a href="https://ghostty.org" target="_blank"><code><img height="50" src="https://github.com/allmightychaos/.github/blob/main/.resources/tools/ghostty.svg"></code></a>
 </p>
 

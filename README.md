@@ -107,7 +107,7 @@ PROGRAMMING LANGUAGES AND TOOLS SECTION
 <!--START_SECTION:waka-->
 
 ```txt
-From: 23 October 2022 - To: 21 December 2026
+From: 23 October 2022 - To: 22 December 2026
 
 Total Time: 1,547 hrs 46 mins
 
